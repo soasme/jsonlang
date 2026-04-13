@@ -12,7 +12,7 @@ requirements = [
 ]
 
 test_requirements = [
-    'pytest==2.9.1',
+    'pytest==9.0.3',
 ]
 
 setup(
